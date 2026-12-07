@@ -143,8 +143,7 @@ export const hiLocale: LocaleTextBundle = {
       selectedRepoFromScm: (path) => `SCM संदर्भ से चयनित रिपॉजिटरी: ${path}`,
       selectedRepoFromEditor: (path) =>
         `सक्रिय संपादक से चयनित रिपॉजिटरी: ${path}`,
-      noRepoMatchedActiveEditor:
-        'सक्रिय संपादक से मेल खाने वाली कोई रिपॉजिटरी नहीं।',
+      noRepoMatchedActiveEditor: 'सक्रिय संपादक से मेल खाने वाली कोई रिपॉजिटरी नहीं।',
       noActiveEditorForRepoSelection:
         'रिपॉजिटरी चयन के लिए कोई सक्रिय संपादक नहीं मिला।',
       selectedOnlyRepo: (path) => `चयनित केवल रिपॉजिटरी: ${path}`,
@@ -157,8 +156,7 @@ export const hiLocale: LocaleTextBundle = {
         `कमिट आउटपुट विकल्प: ${optionsJson}`,
       missingApiKeyWarning: (provider) =>
         `चेतावनी: ${provider} के लिए कोई एपीआई कुंजी नहीं मिली।`,
-      cancelRequestedFromProgress:
-        'प्रगति यूआई से रद्दीकरण का अनुरोध किया गया।',
+      cancelRequestedFromProgress: 'प्रगति यूआई से रद्दीकरण का अनुरोध किया गया।',
       callingGenerateCommitMessage: 'generateCommitMessage को कॉल कर रहा है...',
       repositoryPath: (path) => `रिपॉजिटरी पथ: ${path}`,
       usingModel: (model) => `मॉडल का उपयोग: ${model}`,
@@ -192,8 +190,7 @@ export const hiLocale: LocaleTextBundle = {
       stageAndTrack: 'स्टेज और ट्रैक करें',
       commitGenerated: 'कमिट संदेश उत्पन्न किया गया!',
       viewProviderConsoleAction: 'प्रदाता कंसोल देखें',
-      noChanges:
-        'कमिट करने के लिए कोई परिवर्तन है नहीं। पहले कुछ परिवर्तन करें!',
+      noChanges: 'कमिट करने के लिए कोई परिवर्तन है नहीं। पहले कुछ परिवर्तन करें!',
       generationCanceled: 'कमिट संदेश उत्पादन रद्द कर दिया गया।',
       failedPrefix: 'Commit-Copilot विफल रहा',
     },

@@ -1,4 +1,4 @@
-import React, { useCallback } from 'react';
+import { useCallback } from 'react';
 
 import { BackIcon } from '../components/BackIcon';
 import { useMainViewContext } from '../main-view-context';

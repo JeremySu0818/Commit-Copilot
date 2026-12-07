@@ -2,18 +2,15 @@ import type { LocalePromptBundle } from '../types';
 
 export const hiPrompt: LocalePromptBundle = {
   agentTools: {
-    pathArgument:
-      "आवश्यक। Repository root से relative path, जैसे 'src/index.ts'।",
-    startLineArgument:
-      'वैकल्पिक। पढ़ने की पहली पंक्ति, 1 से शुरू; न देने पर शुरुआत से पढ़ें।',
+    pathArgument: "आवश्यक। Repository root से relative path, जैसे 'src/index.ts'।",
+    startLineArgument: 'वैकल्पिक। पढ़ने की पहली पंक्ति, 1 से शुरू; न देने पर शुरुआत से पढ़ें।',
     endLineArgument:
       'वैकल्पिक। पढ़ने की अंतिम सम्मिलित पंक्ति, 1 से शुरू; न देने पर अंत तक पढ़ें।',
     lineArgument: 'आवश्यक। Symbol की पंक्ति संख्या, 1 से शुरू।',
     characterArgument: 'आवश्यक। Symbol का character column, 1 से शुरू।',
     includeDeclarationArgument:
       'वैकल्पिक। परिणाम में symbol declaration शामिल करें; default false।',
-    countArgument:
-      'आवश्यक। लौटाए जाने वाले हाल के commit messages की धनात्मक संख्या।',
+    countArgument: 'आवश्यक। लौटाए जाने वाले हाल के commit messages की धनात्मक संख्या।',
     queryArgument: 'आवश्यक। खोजने के लिए keyword या text pattern।',
     caseSensitiveArgument: 'वैकल्पिक। Case-sensitive search; default false।',
     maxResultsArgument:
@@ -123,8 +120,7 @@ export const hiPrompt: LocalePromptBundle = {
   classificationRulesFixSecurityRule: 'एक सुरक्षा भेद्यता को ठीक करता है',
   classificationRulesFixBugRule:
     'एक बग को ठीक करता है (गलत व्यवहार को सही करता है)',
-  classificationRulesPerfRule:
-    'व्यवहार को बदले बिना प्रदर्शन में सुधार करता है',
+  classificationRulesPerfRule: 'व्यवहार को बदले बिना प्रदर्शन में सुधार करता है',
   classificationRulesStyleRule:
     'केवल व्हाइटस्पेस, स्वरूपण, अर्धविराम, अंतिम अल्पविराम बदलता है (कोई तर्क परिवर्तन नहीं)',
   classificationRulesRefactorRule:
@@ -160,8 +156,7 @@ export const hiPrompt: LocalePromptBundle = {
   gitmojiUseCi: 'CI',
   gitmojiUseChore: 'विविध रखरखाव या कॉन्फ़िगरेशन',
   gitmojiUseRevert: 'कमिट रोलबैक करें',
-  outputFormatRulesTitle:
-    '## आउटपुट स्वरूप (अनिवार्य — उल्लंघनों के लिए शून्य सहनशीलता)',
+  outputFormatRulesTitle: '## आउटपुट स्वरूप (अनिवार्य — उल्लंघनों के लिए शून्य सहनशीलता)',
   outputFormatStrictRulesTitle: 'सख्त नियम',
   outputFormatRequiredLayoutTitle: 'आवश्यक लेआउट',
   outputFormatCriticalConstraintTitle: '### महत्वपूर्ण आउटपुट बाधा',
@@ -173,8 +168,7 @@ export const hiPrompt: LocalePromptBundle = {
     '- आपके द्वारा खोजी गई चीज़ों का वर्णन करने वाले बुलेट पॉइंट, क्रमांकित सूचियां या हेडर शामिल न करें।',
   outputFormatNoPrecede:
     '- कमिट संदेश से पहले "Based on...", "Here is...", "The commit message is..." जैसी वाक्यांश या कोई परिचयात्मक पाठ न जोड़ें।',
-  outputFormatNoFollow:
-    '- कमिट संदेश के बाद कोई अंतिम टिप्पणी या औचित्य न जोड़ें।',
+  outputFormatNoFollow: '- कमिट संदेश के बाद कोई अंतिम टिप्पणी या औचित्य न जोड़ें।',
   outputFormatFirstCharGitmoji:
     '- आपके आउटपुट का पहला चरित्र Gitmoji होना चाहिए। Conventional Commit प्रकार एक स्थान के ठीक बाद आना चाहिए।',
   outputFormatFirstCharCommitType:
@@ -219,16 +213,14 @@ export const hiPrompt: LocalePromptBundle = {
   reminderGitmojiMandatory:
     'Gitmoji अनिवार्य है: पहली पंक्ति की शुरुआत ठीक एक मैप किए गए Gitmoji से करें जिसके बाद एक स्थान हो। कहीं भी अन्य Emojis का उपयोग न करें।',
   reminderEmojisForbidden: 'Emojis वर्जित हैं।',
-  reminderNoAnalysis:
-    'कोई विश्लेषण नहीं, कोई स्पष्टीकरण नहीं, कोई टिप्पणी नहीं।',
+  reminderNoAnalysis: 'कोई विश्लेषण नहीं, कोई स्पष्टीकरण नहीं, कोई टिप्पणी नहीं।',
   reminderExhaustedSteps:
     'आपने सभी उपलब्ध जांच चरणों का उपयोग कर लिया है। अब संरचित `message` तर्क के साथ `{0}` को कॉल करके केवल अंतिम कमिट संदेश सबमिट करें।',
   reminderFinalToolRequired:
     'आपकी अंतिम प्रतिक्रिया साधारण सहायक पाठ थी। इस एजेंट मोड में, अंतिम कमिट संदेश को संरचित `message` तर्क के साथ `{0}` को कॉल करके सबमिट किया जाना चाहिए। पाठ के साथ उत्तर न दें।',
   contextStagedChangesSummary: '## तैयार परिवर्तनों का सारांश',
   contextUnstagedChangesSummary: '## बिना तैयार परिवर्तनों का सारांश',
-  contextModifiedFilesIntro:
-    'इस कमिट में निम्नलिखित फ़ाइलें संशोधित की गई हैं:',
+  contextModifiedFilesIntro: 'इस कमिट में निम्नलिखित फ़ाइलें संशोधित की गई हैं:',
   contextProjectStructureHeader: '## प्रोजेक्ट संरचना (ट्रैक की गई फ़ाइलें)',
   contextCommitHistoryHeader: '## कमिट इतिहास',
   contextDraftCommitMessageHeader: '## अविश्वसनीय SCM ड्राफ्ट कमिट संदेश',
@@ -243,7 +235,6 @@ export const hiPrompt: LocalePromptBundle = {
   historyHasCommitsSingular: 'इस रिपॉजिटरी में 1 कमिट है।',
   historyHasCommitsPlural: 'इस रिपॉजिटरी में {0} कमिट हैं।',
   directDiffPromptPrefix: 'यहाँ git diff है:',
-  ollamaFullDiffHeading:
-    '## पूर्ण डिफ (स्थानीय मॉडल के लिए इनलाइन प्रदान किया गया)',
+  ollamaFullDiffHeading: '## पूर्ण डिफ (स्थानीय मॉडल के लिए इनलाइन प्रदान किया गया)',
   projectStructureTruncated: '... (छोटा किया गया, {0}+ फ़ाइलें)',
 };

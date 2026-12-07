@@ -1,5 +1,3 @@
-import React from 'react';
-
 import type { StatusMessage } from '../utils';
 
 interface StatusMessageViewProps {

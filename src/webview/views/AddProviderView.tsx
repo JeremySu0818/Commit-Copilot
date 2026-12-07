@@ -1,4 +1,4 @@
-import React, { useCallback, useMemo } from 'react';
+import { useCallback, useMemo } from 'react';
 
 import { normalizeCustomProviderApiFormat } from '../../models/custom-provider';
 import { BackIcon } from '../components/BackIcon';

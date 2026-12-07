@@ -353,13 +353,9 @@ void test('fetchOllamaModels cleans up manual models present in API tags respons
   const unlistedModel = 'custom-unlisted-model';
   const originalFetch = global.fetch;
   const mockFetch = () =>
-    Promise.resolve({
-      ok: true,
-      json: () =>
-        Promise.resolve({
-          models: [{ name: apiModel }],
-        }),
-    } as Response);
+    Promise.resolve(
+      new Response(JSON.stringify({ models: [{ name: apiModel }] })),
+    );
 
   global.fetch = mockFetch;
 

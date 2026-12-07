@@ -1,4 +1,4 @@
-import React, { useReducer, useMemo } from 'react';
+import { useReducer, useMemo } from 'react';
 
 import type { WebviewBootstrapData } from '../shared/webview-bootstrap';
 
