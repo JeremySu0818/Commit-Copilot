@@ -1,5 +1,5 @@
 # Commit Copilot Update Info
 
-## What’s New in Version 1.25.0
+## What’s New in Version 1.25.1
 
-- Added a keyboard shortcut for commit message generation: `Ctrl+Alt+G` (`Cmd+Option+G` on macOS), the same action as the Source Control wand button. Reassign it in Keyboard Shortcuts if needed.
+- Fixed an issue that caused the Commit Copilot panel to appear blank when opened.

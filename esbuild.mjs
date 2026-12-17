@@ -52,6 +52,9 @@ async function main() {
     sourcesContent: false,
     platform: 'browser',
     target: ['es2020'],
+    // Match tsconfig.webview.json ("jsx": "react-jsx"): use the automatic
+    // runtime so no React import is needed in source files.
+    jsx: 'automatic',
     outfile: 'out/webview/main-view.js',
     logLevel: 'silent',
     plugins: [createProblemMatcherPlugin('Webview')],

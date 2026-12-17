@@ -1,5 +1,5 @@
 # Commit Copilot Info Pembaruan
 
-## Yang Baru di Versi 1.25.0
+## Yang Baru di Versi 1.25.1
 
-- Pintasan keyboard baru untuk membuat pesan komit: `Ctrl+Alt+G` (`Cmd+Option+G` pada macOS), sama seperti menekan tombol tongkat sihir di Source Control. Pintasan dapat diubah di Pintasan Keyboard.
+- Memperbaiki masalah yang membuat panel Commit Copilot tampak kosong saat dibuka.

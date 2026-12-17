@@ -1,5 +1,5 @@
 # Commit Copilot Informações da atualização
 
-## Novidades da versão 1.25.0
+## Novidades da versão 1.25.1
 
-- Adicionado um atalho de teclado para gerar mensagens de commit: `Ctrl+Alt+G` (`Cmd+Option+G` no macOS), a mesma ação do ícone de varinha mágica do Source Control. Ele pode ser alterado nos Atalhos de Teclado.
+- Corrigido um problema que fazia o painel do Commit Copilot aparecer em branco ao ser aberto.

@@ -1,5 +1,5 @@
 # Commit Copilot Thông tin cập nhật
 
-## Điểm mới trong phiên bản 1.25.0
+## Điểm mới trong phiên bản 1.25.1
 
-- Thêm phím tắt tạo thông điệp commit: `Ctrl+Alt+G` (`Cmd+Option+G` trên macOS), cùng chức năng với nút cây đũa thần trong Source Control. Bạn có thể đổi phím tắt trong mục Phím tắt.
+- Đã sửa lỗi khiến bảng điều khiển Commit Copilot hiển thị trống khi mở.
